@@ -1,0 +1,101 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Semantic Status Colors (Stitch Smart Park Care tokens)
+val Success = Color(0xFF146C2E)
+val OnSuccess = Color(0xFFFFFFFF)
+val SuccessContainer = Color(0xFFD3F8DC)
+val OnSuccessContainer = Color(0xFF093B17)
+
+val Warning = Color(0xFF9A5B00)
+val OnWarning = Color(0xFFFFFFFF)
+val WarningContainer = Color(0xFFFFE8C2)
+val OnWarningContainer = Color(0xFF4A2800)
+
+val Info = Color(0xFF0B617A)
+val OnInfo = Color(0xFFFFFFFF)
+val InfoContainer = Color(0xFFCBEFFF)
+val OnInfoContainer = Color(0xFF003546)
+
+val MapGrassBackground = Color(0xFFEBF3E8)
+
+// Light Theme Tokens
+val LightPrimary = Color(0xFF005127)
+val LightOnPrimary = Color(0xFFFFFFFF)
+val LightPrimaryContainer = Color(0xFF1B6B3A)
+val LightOnPrimaryContainer = Color(0xFF9AE9AB)
+
+val LightSecondary = Color(0xFF48654E)
+val LightOnSecondary = Color(0xFFFFFFFF)
+val LightSecondaryContainer = Color(0xFFCAEBCD)
+val LightOnSecondaryContainer = Color(0xFF4E6B53)
+
+val LightTertiary = Color(0xFF782C39)
+val LightOnTertiary = Color(0xFFFFFFFF)
+val LightTertiaryContainer = Color(0xFF964350)
+val LightOnTertiaryContainer = Color(0xFFFFCACF)
+
+val LightError = Color(0xFFBA1A1A)
+val LightOnError = Color(0xFFFFFFFF)
+val LightErrorContainer = Color(0xFFFFDAD6)
+val LightOnErrorContainer = Color(0xFF93000A)
+
+val LightBackground = Color(0xFFF7FAF3)
+val LightOnBackground = Color(0xFF181D18)
+val LightSurface = Color(0xFFF7FAF3)
+val LightSurfaceDim = Color(0xFFD7DBD4)
+val LightSurfaceBright = Color(0xFFF7FAF3)
+val LightSurfaceContainerLowest = Color(0xFFFFFFFF)
+val LightSurfaceContainerLow = Color(0xFFF1F5ED)
+val LightSurfaceContainer = Color(0xFFEBEFE8)
+val LightSurfaceContainerHigh = Color(0xFFE6E9E2)
+val LightSurfaceContainerHighest = Color(0xFFE0E4DD)
+val LightOnSurface = Color(0xFF181D18)
+val LightSurfaceVariant = Color(0xFFDBE5D9)
+val LightOnSurfaceVariant = Color(0xFF404940)
+val LightOutline = Color(0xFF707A6F)
+val LightOutlineVariant = Color(0xFFBFC9BD)
+val LightInverseSurface = Color(0xFF2D322D)
+val LightInverseOnSurface = Color(0xFFEEF2EB)
+val LightInversePrimary = Color(0xFF8AD89C)
+
+// Dark Theme Tokens
+val DarkPrimary = Color(0xFF8AD89C)
+val DarkOnPrimary = Color(0xFF003919)
+val DarkPrimaryContainer = Color(0xFF1B6B3A)
+val DarkOnPrimaryContainer = Color(0xFF9AE9AB)
+
+val DarkSecondary = Color(0xFFAFCFB2)
+val DarkOnSecondary = Color(0xFF1B3622)
+val DarkSecondaryContainer = Color(0xFF314D37)
+val DarkOnSecondaryContainer = Color(0xFF9DBDA1)
+
+val DarkTertiary = Color(0xFFFFB2BA)
+val DarkOnTertiary = Color(0xFF5C1625)
+val DarkTertiaryContainer = Color(0xFF964350)
+val DarkOnTertiaryContainer = Color(0xFFFFCACF)
+
+val DarkError = Color(0xFFFFB4AB)
+val DarkOnError = Color(0xFF690005)
+val DarkErrorContainer = Color(0xFF93000A)
+val DarkOnErrorContainer = Color(0xFFFFDAD6)
+
+val DarkBackground = Color(0xFF101410)
+val DarkOnBackground = Color(0xFFE0E4DD)
+val DarkSurface = Color(0xFF101410)
+val DarkSurfaceDim = Color(0xFF101410)
+val DarkSurfaceBright = Color(0xFF363A36)
+val DarkSurfaceContainerLowest = Color(0xFF0B0F0B)
+val DarkSurfaceContainerLow = Color(0xFF181D18)
+val DarkSurfaceContainer = Color(0xFF1C211C)
+val DarkSurfaceContainerHigh = Color(0xFF272B27)
+val DarkSurfaceContainerHighest = Color(0xFF313631)
+val DarkOnSurface = Color(0xFFE0E4DD)
+val DarkSurfaceVariant = Color(0xFF404940)
+val DarkOnSurfaceVariant = Color(0xFFBFC9BD)
+val DarkOutline = Color(0xFF899389)
+val DarkOutlineVariant = Color(0xFF404940)
+val DarkInverseSurface = Color(0xFFE0E4DD)
+val DarkInverseOnSurface = Color(0xFF2D322D)
+val DarkInversePrimary = Color(0xFF1C6C3B)

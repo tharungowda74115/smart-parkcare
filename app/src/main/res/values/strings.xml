@@ -1,0 +1,113 @@
+<resources>
+    <string name="app_name">Smart Park Care</string>
+    <string name="role_public">Public</string>
+    <string name="role_guard">Guard</string>
+    <string name="role_admin">Admin</string>
+
+    <string name="header_public_report_subtitle">Public Reporting</string>
+    <string name="header_public_tracking_subtitle">Complaint Tracking</string>
+    <string name="header_guard_title">Guard Dispatch</string>
+    <string name="header_guard_subtitle">Field Maintenance</string>
+    <string name="header_admin_title">Admin Oversight</string>
+    <string name="header_admin_subtitle">All Municipal Parks</string>
+
+    <string name="nav_report_issue">Report Issue</string>
+    <string name="nav_my_complaints">My Complaints</string>
+
+    <string name="report_headline">Report a park issue</string>
+    <string name="report_subtitle">Pin the exact spot so a nearby park guard can respond fast.</string>
+    <string name="gps_ready">GPS Ready</string>
+    <string name="select_park_label">Select park</string>
+    <string name="category_section_label">What needs attention?</string>
+    <string name="category_error">Please select an issue category.</string>
+    <string name="duplicate_title">Similar report already active nearby</string>
+    <string name="duplicate_track_link">Track existing report</string>
+    <string name="duplicate_dismiss">Report new spot anyway</string>
+
+    <string name="gps_card_title">Exact GPS Location</string>
+    <string name="gps_card_subtitle">Tap map to adjust pin</string>
+    <string name="use_gps">Use GPS</string>
+    <string name="pin_locked">Pin locked</string>
+    <string name="pin_adjusted">Pin adjusted</string>
+    <string name="gps_locked">GPS locked</string>
+    <string name="park_gps_locked">Park GPS locked</string>
+    <string name="issue_pin_label">Issue Pin</string>
+
+    <string name="photo_evidence_label">Photo evidence</string>
+    <string name="photo_evidence_hint">Helps guards bring right tools</string>
+    <string name="take_photo">Take Photo</string>
+    <string name="upload_gallery">Upload Gallery</string>
+    <string name="remove_photo">Remove photo</string>
+
+    <string name="description_label">Short description</string>
+    <string name="description_placeholder">Describe the location landmark or safety hazard...</string>
+    <string name="description_error">Please enter at least 10 characters.</string>
+    <string name="urgent_title">Mark as urgent safety hazard</string>
+    <string name="urgent_subtitle">Alerts the nearest park guard immediately</string>
+    <string name="submit_complaint">Submit Complaint</string>
+    <string name="submitting">Submitting...</string>
+    <string name="complaint_submitted_title">Complaint Submitted</string>
+    <string name="track_status">Track Status</string>
+    <string name="view_in_guard_app">View in Guard App</string>
+
+    <string name="my_complaints_title">My Complaints</string>
+    <string name="my_complaints_subtitle">Track live repair progress and view resolved proof photos.</string>
+    <string name="tab_all">All</string>
+    <string name="tab_active">Active</string>
+    <string name="tab_history">History</string>
+    <string name="resolution_proof_title">Resolution Proof (Before &amp; After)</string>
+    <string name="before_label">Before</string>
+    <string name="after_label">After</string>
+    <string name="empty_complaints_title">No complaints in this view</string>
+    <string name="empty_complaints_cta">Report a new park issue</string>
+
+    <string name="urgent_dispatch_alert">Urgent Dispatch Alert</string>
+    <string name="tab_new_urgent">New &amp; Urgent</string>
+    <string name="tab_in_progress">In Progress</string>
+    <string name="tab_resolved">Resolved</string>
+    <string name="action_navigate">Navigate</string>
+    <string name="action_start_repair">Start Repair</string>
+    <string name="action_mark_resolved">Mark Resolved</string>
+    <string name="empty_guard_title">No tasks in this queue</string>
+    <string name="empty_guard_subtitle">All caught up for this status filter.</string>
+
+    <string name="nav_modal_title">Navigate to Issue</string>
+    <string name="nav_route_hint">Route: Enter via Main Park Gate → Follow paved North Trail 140m → Turn left at marker.</string>
+    <string name="open_google_maps">Open in Google Maps</string>
+
+    <string name="resolve_modal_title">Upload Resolution Proof</string>
+    <string name="before_photo_label">Before Photo</string>
+    <string name="after_photo_label">After Photo (Required)</string>
+    <string name="capture_after">Capture After</string>
+    <string name="resolution_note_label">Resolution description (Required)</string>
+    <string name="resolution_note_placeholder">Describe repairs completed and safety checks...</string>
+    <string name="resolve_error">Please upload an After photo and enter at least 6 characters.</string>
+    <string name="mark_resolved_notify">Mark Resolved &amp; Notify User</string>
+
+    <string name="kpi_open">Open</string>
+    <string name="kpi_resolved">Resolved</string>
+    <string name="kpi_cleanliness">Cleanliness</string>
+    <string name="admin_tab_complaints">Complaints</string>
+    <string name="admin_tab_guards">Guards</string>
+    <string name="admin_tab_reports">Reports</string>
+    <string name="all_parks">All Parks</string>
+    <string name="assigned_guard_label">Assigned Guard:</string>
+    <string name="on_duty">On Duty</string>
+    <string name="off_duty">Off Duty</string>
+    <string name="monthly_report_title">Monthly Park Cleanliness Report</string>
+    <string name="generate_report_btn">Generate Summary Snapshot</string>
+
+    <string name="tracking_search_placeholder">Track by ticket ID (#PK-2048), park, or issue...</string>
+    <string name="tracking_details_btn">Tracking Details</string>
+    <string name="tracking_sheet_title">Live Issue Tracking</string>
+    <string name="open_in_maps_short">Open in Maps</string>
+    <string name="search_nearby_parks_maps">Search Nearby Parks in Google Maps</string>
+    <string name="enable_push_alerts">Enable Alerts</string>
+    <string name="emergency_alerts_title">Emergency &amp; Dispatch Alerts</string>
+    <string name="admin_emergency_alert">Admin Emergency Alert</string>
+    <string name="mark_all_read">Mark all read</string>
+    <string name="before_camera_label">Before Camera</string>
+    <string name="after_camera_label">After Camera</string>
+    <string name="gallery_short">Gallery</string>
+    <string name="assign_guard_to_solve">Assign Guard to Solve:</string>
+</resources>
